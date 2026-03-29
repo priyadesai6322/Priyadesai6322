@@ -1,5 +1,9 @@
-## Hi there 👋
+ 
+## Hi, I'm Priya 👋  
 
+💻 Skills: SQL, Power BI, Excel, Tableau  
+📊 Projects: Bike Sales Analysis  
+📫 Contact: LinkedIn link
 <!--
 **priyadesai6322/Priyadesai6322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
